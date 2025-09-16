@@ -1,11 +1,11 @@
 ## Web page
- 
-<a href="https://www.plentymarkets.co.uk/" target="_blank">plentymarkets.co.uk</a>
- 
-## Email
- 
-<a href="mailto:support@plentymarkets.com">support@plentymarkets.com</a>
+
+<a href="https://www.plentyone.com/" target="_blank">PlentyONE Homepage</a>
+
+## Support 
+
+<a href="https://www.plentyone.com/support-centre">PlentyONE Support Center</a>
 
 ## Manual
 
-<a href="https://knowledge.plentymarkets.com/en/omni-channel/multi-channel/fruugo" target="_blank">Knowledge</a>
+<a href="https://knowledge.plentymarkets.com/en-gb/manual/main/markets/fruugo.html" target="_blank">Knowledge</a>

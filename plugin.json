@@ -1,16 +1,16 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "name": "Fruugo",
   "marketplaceName": "Fruugo",
-  "description": "Um Fruugo in plentymarkets nutzen zu können, ist eine Händlerregistrierung bei Fruugo nötig.",
+  "description": "Um Fruugo in PlentyONE nutzen zu können, ist eine Händlerregistrierung bei Fruugo nötig.",
   "namespace": "MultiChannelFruugo",
   "pluginIcon": "icon_plugin_xs.png",
-  "author": "plentymarkets GmbH",
-  "email": "support@plentymarkets.eu",
+  "author": "PlentyONE GmbH",
+  "email": "https://www.plentyone.com/de/support-center",
   "authorIcon": "icon_author_xs.png",
   "shortDescription": {
-    "de": "Über die Anbindung des Online-Marktplatzes Fruugo wird der automatische Austausch von Artikel- und Auftragsdaten mit plentymarkets ermöglicht, um Artikel auf Fruugo zu listen. Die Schnittstelle zu Fruugo ist in plentymarkets 7 bereits integriert.",
-    "en": "The integration of the online marketplace Fruugo enables an automatic exchange of item- and order data with plentymarkets, allowing to list items on Fruugo. The interface to Fruugo is already integrated into plentymarkets 7."
+    "de": "Über die Anbindung des Online-Marktplatzes Fruugo wird der automatische Austausch von Artikel- und Auftragsdaten mit PlentyONE ermöglicht, um Artikel auf Fruugo zu listen. Die Schnittstelle zu Fruugo ist in PlentyONE bereits integriert.",
+    "en": "The integration of the online marketplace Fruugo enables an automatic exchange of item- and order data with PlentyONE, allowing to list items on Fruugo. The interface to Fruugo is already integrated into PlentyONE."
   },
   "license": "AGPL-3.0",
   "categories": [
