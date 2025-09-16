@@ -3,7 +3,7 @@
 
 <div class="container-toc"></div>
 
-We connected plentymarkets with the marketplace Fruugo to give you yet another opportunity to place your items internationally and to expand your customer base.
+We connected PlentyONE with the marketplace Fruugo to give you yet another opportunity to place your items internationally and to expand your customer base.
 
 Fruugo is a global market which is specialized in cross-boarder trade. With Fruugo you can reach potential customers in 23 countries - among them numerous EU countries as well as Russia, Australia, the USA and South Africa. The platform removes potential obstacles that may hinder an easy start in global trade.
 
@@ -23,7 +23,7 @@ Fruugo checks all incoming orders to prevent fraud. In the case that a fraud att
 
 Fruugo does not charge any costs for registration or basic fees. Regardless of the types of items that you list on Fruugo - only a percentage of the item's net price, currently 10 %, will be charged.
 
-## Fuss-free order processing with plentymarkets
+## Fuss-free order processing with PlentyONE
 
-Enjoy the comfort of using the plentymarkets backend to list your items on Fruugo as well as numerous other integrated marketplaces and benefit from the possibilities to automate your routine processes in plentymarkets. You will find all the information you need to activate the marketplace Fruugo in our [manual](https://knowledge.plentymarkets.com/en/omni-channel/multi-channel/fruugo).
+Enjoy the comfort of using the PlentyONE backend to list your items on Fruugo as well as numerous other integrated marketplaces and benefit from the possibilities to automate your routine processes in PlentyONE. You will find all the information you need to activate the marketplace Fruugo in our [manual](https://knowledge.plentymarkets.com/en-gb/manual/main/markets/fruugo.html).
 

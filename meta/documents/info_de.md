@@ -12,7 +12,7 @@ Der globale Marktplatz Fruugo ist auf grenzübergreifenden Handel spezialisiert.
 <li>Schutz vor Betrugsversuchen</li>
 <li>Keine Fixkosten</li> </ul>
 
-## Unkomplizierte Abwicklung über plentymarkets
+## Unkomplizierte Abwicklung über PlentyONE
 
-Wie bei allen in plentymarkets integrierten Marktplätzen stellen Sie Ihre Artikel ganz bequem über Ihr plentymarkets Backend bei Fruugo ein und profitieren auch bei der Auftragsabwicklung von den vielen Automatisierungsmöglichkeiten in plentymarkets.
+Wie bei allen in PlentyONE integrierten Marktplätzen stellen Sie Ihre Artikel ganz bequem über Ihr PlentyONE Backend bei Fruugo ein und profitieren auch bei der Auftragsabwicklung von den vielen Automatisierungsmöglichkeiten in PlentyONE.
 
